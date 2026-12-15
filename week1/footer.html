@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Footer</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0
+    }
+
+    html,
+    body {
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+      overflow: hidden
+    }
+
+    html::-webkit-scrollbar,
+    body::-webkit-scrollbar {
+      display: none
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #fdd813;
+      color: #111;
+      line-height: 1.45
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none
+    }
+
+    footer {
+      padding: 18px 48px 12px
+    }
+
+    .grid {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1.1fr 1fr 1fr;
+      gap: 24px
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: 1.8px
+    }
+
+    .about p {
+      font-size: 12px;
+      margin-top: 10px;
+      max-width: 270px;
+      color: #1f1f1f
+    }
+
+    .col h3 {
+      font-size: 13.5px;
+      font-weight: 700;
+      margin-bottom: 8px
+    }
+
+    .col ul {
+      list-style: none
+    }
+
+    .col li {
+      margin-bottom: 4px
+    }
+
+    .col a {
+      font-size: 12px
+    }
+
+    .col a:hover,
+    .bottom a:hover {
+      text-decoration: underline
+    }
+
+    .bottom {
+      max-width: 1240px;
+      margin: 12px auto 0;
+      padding-top: 10px;
+      border-top: 1px solid rgba(0, 0, 0, .12);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 11.5px
+    }
+
+    @media(max-width:900px) {
+      .grid {
+        grid-template-columns: 1fr
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <footer>
+    <div class="grid">
+      <div class="about">
+        <a href="content.html" target="contentFrame" class="logo">
+          <svg width="24" height="28" viewBox="0 0 28 32" fill="none">
+            <path d="M4 5.5L18 2V26.5L4 30V5.5Z" stroke="#111" stroke-width="1.6" fill="#FDE047" />
+            <path d="M18 2L24 4.5V28.5L18 26.5M14 12C12 11 9 12 9 16s3 5 5 3" stroke="#111" stroke-width="1.5"
+              stroke-linecap="round" />
+          </svg>
+          <span>CROSSWORD</span>
+        </a>
+        <p>Crossword Bookstore draws book lovers of all ages into a community where they can discover great books,
+          engage with booklovers and meet their favourite literary personalities.</p>
+      </div>
+      <div class="col">
+        <h3>Category</h3>
+        <ul>
+          <li><a href="content.html#bestsellers" target="contentFrame">Books</a></li>
+          <li><a href="content.html#carnival" target="contentFrame">Stationery</a></li>
+          <li><a href="content.html#carnival" target="contentFrame">Toys</a></li>
+          <li><a href="content.html#carnival" target="contentFrame">Gifts</a></li>
+        </ul>
+      </div>
+      <div class="col">
+        <h3>Useful links</h3>
+        <ul>
+          <li><a href="content.html#bestsellers" target="contentFrame">Secure Shopping</a></li>
+          <li><a href="content.html#bestsellers" target="contentFrame">Privacy Policy</a></li>
+          <li><a href="content.html#bestsellers" target="contentFrame">Terms of Use</a></li>
+        </ul>
+      </div>
+      <div class="col">
+        <h3>About us</h3>
+        <ul>
+          <li><a href="content.html#book-details" target="contentFrame">About Us</a></li>
+          <li><a href="content.html#carnival" target="contentFrame">Store Locator</a></li>
+          <li><a href="content.html#book-details" target="contentFrame">Blogs</a></li>
+        </ul>
+      </div>
+      <div class="col">
+        <h3>Store &amp; Support</h3>
+        <ul>
+
+          <li><a href="content.html#bestsellers" target="contentFrame">Contact Us</a></li>
+          <li><a href="content.html#bestsellers" target="contentFrame">Track your order</a></li>
+        </ul>
+      </div>
+    </div>
+
+  </footer>
+</body>
+
+</html>
